@@ -1,0 +1,17 @@
+*.exe
+*.o
+*.out
+a.out
+# programs build next to the sources
+problem-set-2/caesar
+problem-set-2/readability
+problem-set-2/scrabble
+problem-set-2/substitution
+problem-set-3/plurality
+problem-set-3/runoff
+problem-set-3/sort
+problem-set-4/filter/filter
+problem-set-4/recover/recover
+problem-set-4/volume/volume
+problem-set-5/inheritance
+problem-set-5/speller/speller
